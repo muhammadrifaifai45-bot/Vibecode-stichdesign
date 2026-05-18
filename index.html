@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Narrow:wght@400;500;600;700;900&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "tertiary-fixed-dim": "#ffb4a8",
+                    "outline": "#747878",
+                    "on-tertiary-container": "#ff291d",
+                    "tertiary-container": "#410000",
+                    "on-background": "#1b1c1d",
+                    "secondary-fixed": "#e2e2e2",
+                    "surface-dim": "#dbd9dc",
+                    "surface-container-low": "#f5f3f5",
+                    "on-secondary-fixed-variant": "#454747",
+                    "on-tertiary-fixed-variant": "#930001",
+                    "outline-variant": "#c4c7c7",
+                    "primary-fixed-dim": "#c8c6c5",
+                    "on-primary-fixed-variant": "#474646",
+                    "on-primary-fixed": "#1c1b1b",
+                    "on-primary-container": "#858383",
+                    "primary-fixed": "#e5e2e1",
+                    "surface-container-lowest": "#ffffff",
+                    "secondary": "#5d5f5f",
+                    "surface-container-highest": "#e3e2e4",
+                    "on-primary": "#ffffff",
+                    "on-surface": "#1b1c1d",
+                    "on-tertiary-fixed": "#410000",
+                    "tertiary": "#000000",
+                    "secondary-container": "#dcdddd",
+                    "error-container": "#ffdad6",
+                    "on-error": "#ffffff",
+                    "inverse-primary": "#c8c6c5",
+                    "surface-tint": "#5f5e5e",
+                    "tertiary-fixed": "#ffdad5",
+                    "on-secondary-container": "#5f6161",
+                    "surface-container-high": "#e9e8ea",
+                    "surface-variant": "#e3e2e4",
+                    "primary": "#000000",
+                    "surface-bright": "#faf9fb",
+                    "inverse-on-surface": "#f2f0f2",
+                    "on-secondary-fixed": "#1a1c1c",
+                    "error": "#ba1a1a",
+                    "on-secondary": "#ffffff",
+                    "secondary-fixed-dim": "#c6c6c7",
+                    "on-error-container": "#93000a",
+                    "on-surface-variant": "#444748",
+                    "background": "#faf9fb",
+                    "surface-container": "#efedef",
+                    "inverse-surface": "#303032",
+                    "primary-container": "#1c1b1b",
+                    "surface": "#faf9fb",
+                    "on-tertiary": "#ffffff"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "section-gap-lg": "84px",
+                    "margin-desktop": "48px",
+                    "gutter": "16px",
+                    "margin-mobile": "20px",
+                    "max-width": "1440px",
+                    "section-gap-sm": "48px"
+            },
+            "fontFamily": {
+                    "h2": ["Archivo Narrow"],
+                    "label-sm": ["Inter"],
+                    "button-text": ["Inter"],
+                    "hero-heading": ["Archivo Narrow"],
+                    "body": ["Inter"],
+                    "h1": ["Archivo Narrow"],
+                    "hero-heading-mobile": ["Archivo Narrow"]
+            },
+            "fontSize": {
+                    "h2": ["24px", {"lineHeight": "1.2", "fontWeight": "500"}],
+                    "label-sm": ["12px", {"lineHeight": "1.0", "letterSpacing": "0.02em", "fontWeight": "500"}],
+                    "button-text": ["16px", {"lineHeight": "1.0", "fontWeight": "500"}],
+                    "hero-heading": ["76px", {"lineHeight": "1.0", "letterSpacing": "-0.04em", "fontWeight": "900"}],
+                    "body": ["16px", {"lineHeight": "1.5", "letterSpacing": "0.01em", "fontWeight": "500"}],
+                    "h1": ["16px", {"lineHeight": "1.2", "fontWeight": "500"}],
+                    "hero-heading-mobile": ["48px", {"lineHeight": "1.0", "letterSpacing": "-0.02em", "fontWeight": "500"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            vertical-align: middle;
+        }
+        body {
+            background-color: #faf9fb;
+            color: #1b1c1d;
+        }
+    </style>
+</head>
+<body class="antialiased">
+<!-- Top Navigation Bar -->
+<nav class="fixed top-0 w-full z-50 flex justify-between items-center px-margin-desktop h-20 max-w-full mx-auto bg-surface dark:bg-background border-b border-outline-variant dark:border-outline">
+<div class="flex items-center gap-12">
+<span class="text-h1 font-h1 font-black text-primary dark:text-on-background tracking-tight">STITCH</span>
+<div class="hidden md:flex gap-8">
+<a class="text-primary dark:text-on-background border-b-2 border-primary dark:border-on-background pb-1 font-h1 text-h1 uppercase tracking-tight hover:text-primary transition-colors" href="#">EXTENSIONS</a>
+<a class="text-secondary dark:text-secondary-fixed-dim font-h1 text-h1 uppercase tracking-tight hover:text-primary transition-colors" href="#">INTEGRATIONS</a>
+<a class="text-secondary dark:text-secondary-fixed-dim font-h1 text-h1 uppercase tracking-tight hover:text-primary transition-colors" href="#">THEMES</a>
+<a class="text-secondary dark:text-secondary-fixed-dim font-h1 text-h1 uppercase tracking-tight hover:text-primary transition-colors" href="#">RESOURCES</a>
+</div>
+</div>
+<div class="flex items-center gap-6">
+<div class="relative hidden lg:block">
+<input class="h-10 bg-surface-container-low border border-outline-variant rounded-full px-4 text-label-sm w-64 focus:outline-none focus:border-primary" placeholder="SEARCH MARKETPLACE" type="text"/>
+<span class="material-symbols-outlined absolute right-3 top-2 text-secondary" data-icon="search">search</span>
+</div>
+<div class="flex gap-4">
+<button class="text-primary"><span class="material-symbols-outlined" data-icon="shopping_cart">shopping_cart</span></button>
+<button class="text-primary"><span class="material-symbols-outlined" data-icon="account_circle">account_circle</span></button>
+</div>
+</div>
+</nav>
+<main class="mt-20">
+<!-- Hero Section -->
+<section class="max-w-max-width mx-auto px-margin-desktop py-section-gap-lg flex flex-col items-center text-center">
+<h1 class="font-hero-heading text-hero-heading uppercase mb-6 max-w-4xl">UNLEASH THE POWER OF STITCH</h1>
+<p class="font-body text-body text-secondary mb-12 max-w-xl">Your workflow, perfected. Just do it. High-performance extensions designed for elite digital architecture.</p>
+<div class="flex gap-4">
+<button class="bg-primary text-on-primary px-10 py-4 rounded-full font-button-text hover:bg-neutral-800 transition-colors">EXPLORE NOW</button>
+<button class="border border-outline text-primary px-10 py-4 rounded-full font-button-text hover:bg-surface-container transition-colors">VIEW DOCUMENTATION</button>
+</div>
+</section>
+<!-- Featured Visual Grid -->
+<section class="max-w-max-width mx-auto px-margin-desktop mb-section-gap-lg">
+<div class="grid grid-cols-12 gap-gutter h-[600px]">
+<div class="col-span-8 relative overflow-hidden bg-surface-container">
+<img class="w-full h-full object-cover grayscale" data-alt="A high-contrast, professional workspace with multiple sleek monitors displaying complex code and data visualizations. The lighting is cold and clinical, emphasizing a premium tech atmosphere. Deep shadows and bright highlights create a dramatic, athletic retail aesthetic, with minimalist furniture and a clean, spacious environment." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDhzd2jkX_S8ce1kxw2Fpno-q5kyWJumahiuK3MUya5YiRjye08ZfVpg3UMIHhCmewKIGk1jM8ZT_WKucxAOSgSmmdAmVgNAZQTfazSNtZJny7OKGJrVBlzUhoxSqTLKEfEiZUNe-06VuPslCgoBYOXyrg12TdPAYBEjMgNR_utGTimYWBDL6xN-1JqNqI2WoAPqQep_PHCNZOf9S5kUCpngLB-5tYvVkV7Qb4we8G6CVo9Fl9iCksPYmeXON6BSdXCX_PCrGAN1SaZ"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+<div class="absolute bottom-8 left-8 text-on-primary">
+<span class="bg-[#EE0005] px-3 py-1 text-label-sm font-bold uppercase mb-4 inline-block">PRO SERIES</span>
+<h2 class="font-h2 text-h2 text-4xl mb-2 uppercase">STITCH CORE ENGINE</h2>
+<p class="font-body text-body opacity-90 uppercase">The backbone of your high-performance stack.</p>
+</div>
+</div>
+<div class="col-span-4 relative overflow-hidden bg-secondary-container">
+<img class="w-full h-full object-cover grayscale" data-alt="Abstract digital representation of global connectivity and data sync. Streams of glowing white light and particles flow against a deep black background, suggesting speed and high-volume information transfer. The visual style is aggressive and modern, using stark contrasts and a minimal color palette of black, white, and a single sharp red accent." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBOWinHR0KJGqulssfkteg8dTbbV90wH3-rC2zQrzbxxahNZhuwmVVNeHA01WMPJlKHSU1cmfS7QKEJom_vPqHBqgykgXFr9bPRkIA67mEr11EOJRgLRX3rFxF28h2Vbf0YmZ79PokcKtAcJ2gUXdRctLOAVmCR4N37P0Y9AIo6-aHUMnzUB7PjpKbEka8y9hqWQzZEwt9kiDKrmwwXSXd6Pdgx0gnHCwntdUEiB_6kqe5BhVxGOaqYWIXFwZ23W6d1OOaAKHdCUs_K"/>
+<div class="absolute inset-0 bg-black/30"></div>
+<div class="absolute bottom-8 left-8 text-on-primary">
+<h2 class="font-h2 text-h2 text-3xl uppercase">CLOUD SYNC V2</h2>
+</div>
+</div>
+</div>
+</section>
+<!-- Filter Controls -->
+<section class="bg-surface-container-low border-y border-outline-variant py-8 sticky top-20 z-40">
+<div class="max-w-max-width mx-auto px-margin-desktop flex flex-wrap gap-4 items-center">
+<span class="font-label-sm text-label-sm text-secondary uppercase mr-4">Filter By</span>
+<div class="relative">
+<select class="appearance-none h-12 bg-surface px-6 pr-12 rounded-full border border-outline text-label-sm font-medium uppercase focus:outline-none focus:ring-1 focus:ring-primary w-56">
+<option>All Analytics</option>
+<option>Performance</option>
+<option>User Data</option>
+</select>
+<span class="material-symbols-outlined absolute right-4 top-3.5 pointer-events-none" data-icon="expand_more">expand_more</span>
+</div>
+<div class="relative">
+<select class="appearance-none h-12 bg-surface px-6 pr-12 rounded-full border border-outline text-label-sm font-medium uppercase focus:outline-none focus:ring-1 focus:ring-primary w-56">
+<option>Automations</option>
+<option>Webhooks</option>
+<option>Workflows</option>
+</select>
+<span class="material-symbols-outlined absolute right-4 top-3.5 pointer-events-none" data-icon="expand_more">expand_more</span>
+</div>
+<div class="relative">
+<select class="appearance-none h-12 bg-surface px-6 pr-12 rounded-full border border-outline text-label-sm font-medium uppercase focus:outline-none focus:ring-1 focus:ring-primary w-56">
+<option>UI Components</option>
+<option>Buttons</option>
+<option>Navigation</option>
+</select>
+<span class="material-symbols-outlined absolute right-4 top-3.5 pointer-events-none" data-icon="expand_more">expand_more</span>
+</div>
+<button class="ml-auto text-label-sm uppercase font-bold underline decoration-2 underline-offset-4">Reset Filters</button>
+</div>
+</section>
+<!-- Product Grid -->
+<section class="max-w-max-width mx-auto px-margin-desktop py-section-gap-sm">
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-x-gutter gap-y-12">
+<!-- Product 1 -->
+<div class="group cursor-pointer">
+<div class="relative bg-surface-container aspect-square mb-4 overflow-hidden">
+<img class="w-full h-full object-cover grayscale group-hover:scale-105 transition-transform duration-500" data-alt="Minimalist server room with glowing fiber optic cables and server racks. The image is captured in black and white with high contrast, emphasizing structural geometry and technological precision. A sense of immense processing power and silent, efficient operation defines the mood." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBUr_IT53j-m3YgUWWmoQnNQB23yYCsdW_IgZn8i26fM_H6UnwHeEItZtRHgUQd8YwrBi-SBHB3T6k9jpc3YZQNukigMIajR7iJVOswFZ9y0U85KK0yrQLpXd3xKdji_xTN2OMwVfumVcpL7yOqVQkQh_zZRrzvjNr-7XtSHP72FQsdv0QfcG6w7SzTm_9Q9za4bl40qO2D4fpuPMG7pzNB37eG3nwCp5_6dkO5HOq809LgwGgAE2UQTDbgQqtqdmPNsB9lU836qI2y"/>
+<span class="absolute top-0 left-0 bg-[#EE0005] text-on-primary px-3 py-1 text-[10px] font-black uppercase tracking-widest">PREMIUM</span>
+</div>
+<div class="space-y-1">
+<h3 class="font-h1 text-h1 uppercase">Cloud Sync Pro</h3>
+<p class="font-label-sm text-label-sm text-secondary uppercase">Enterprise Connectivity</p>
+<p class="font-h1 text-h1 mt-2">$249.00</p>
+</div>
+</div>
+<!-- Product 2 -->
+<div class="group cursor-pointer">
+<div class="relative bg-surface-container aspect-square mb-4 overflow-hidden">
+<img class="w-full h-full object-cover grayscale group-hover:scale-105 transition-transform duration-500" data-alt="Conceptual visualization of real-time data metrics shown as sharp, crystalline spikes on a grid. High-key lighting highlights the white translucent materials against a deep black void. The composition is dynamic and sharp, representing speed, accuracy, and modern analytical power." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAUGKZKdZzFjEhm4qFuuCofbjy3ssKpgC-Pk7xzUbTRfnvHDmdzFrFpcifSiB_9swDAyAxMEXk6ukdnoqpnSXIeNv5rIxWaKLz7aAoNLZ2QFpFCFLM-_ojPQp-EuQPwajhQiKiwGYtkwF0qd_c_z-jynW3Y1S-p6MFX1NvbGLQPUtCzce8iiGM378oOhlw1Ew0Pro6BPgp1Whx82zg5D0mBx7jIyIBkicH3erCdEradnb_khBzG7Nf7F2swbstdq1JNzAD442FNlAPv"/>
+</div>
+<div class="space-y-1">
+<h3 class="font-h1 text-h1 uppercase">Real-time Metrics</h3>
+<p class="font-label-sm text-label-sm text-secondary uppercase">Analytics Engine</p>
+<p class="font-h1 text-h1 mt-2">$129.00</p>
+</div>
+</div>
+<!-- Product 3 -->
+<div class="group cursor-pointer">
+<div class="relative bg-surface-container aspect-square mb-4 overflow-hidden">
+<img class="w-full h-full object-cover grayscale group-hover:scale-105 transition-transform duration-500" data-alt="Hyper-detailed close-up of computer chip architecture, rendered in a striking high-contrast black and white style. Geometric precision and complex patterns are illuminated with dramatic directional light, creating deep shadows that enhance the sense of high-performance hardware and intricate design." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBaMHjz21Op1dy8-lTsYfGGqWBStFSUEm1hmOfldnWcGIQsgE_F47Y4b72MUaL1DyocdWNv_0mSETxtGtt1SgycQzKUB7Lpi9Mt98rBYjNkrOz83sgnAtImJOHRzbWD-U1Xx0gu4EWPPcQE6fPeM1WNdFvGm-MEG-9GhKjt1I-CkbcIoCiAzaZWDBjdTWeussUhML1qj4xR1Rkv6B4aEy-hRUpa0jJ0cy_YJ5Rc5gHMNWDOWqKMXkpujPGaBEq3A4C-409xOslYVq2H"/>
+<span class="absolute top-0 left-0 bg-[#EE0005] text-on-primary px-3 py-1 text-[10px] font-black uppercase tracking-widest">PREMIUM</span>
+</div>
+<div class="space-y-1">
+<h3 class="font-h1 text-h1 uppercase">Custom Shaders</h3>
+<p class="font-label-sm text-label-sm text-secondary uppercase">Graphic Extensions</p>
+<p class="font-h1 text-h1 mt-2">$189.00</p>
+</div>
+</div>
+<!-- Product 4 -->
+<div class="group cursor-pointer">
+<div class="relative bg-surface-container aspect-square mb-4 overflow-hidden">
+<img class="w-full h-full object-cover grayscale group-hover:scale-105 transition-transform duration-500" data-alt="An abstract flow of liquid mercury-like data streams across a dark interface. The texture is smooth and reflective, with sharp highlights cutting through the darkness. It conveys a message of fluid automations and seamless background processes, maintaining a cold, professional aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDNA2elY_WvH33hfWya1_eA3YMZEbrVJ1C8bLJ0EeT6vvCYByi0HV7OheAak5jUIQ_KJjrInRDaxoi4DHXDvxi6tZR8LPmWtWxBNtMbJmJkGjkoTNP5GztoakuzTnM2bwe28jdtPWTSHYFnYc1eUCEKLnKktQZdLtWhFynWY92-gX2bvjNUOKiw_iWuM4HRbo8K8-KbHW5zTaMBzZRyiobgnIyWb7JquOFtniFVQxa7FAtPa9NfcekMRbxm1Z4Ft1QgnH6SgQAmkW1P"/>
+</div>
+<div class="space-y-1">
+<h3 class="font-h1 text-h1 uppercase">Auto-Flow Automations</h3>
+<p class="font-label-sm text-label-sm text-secondary uppercase">Workflow Tools</p>
+<p class="font-h1 text-h1 mt-2">$89.00</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Newsletter Section -->
+<section class="max-w-max-width mx-auto px-margin-desktop py-section-gap-lg">
+<div class="border-2 border-primary p-12 md:p-24 flex flex-col items-center text-center">
+<h2 class="font-hero-heading text-4xl md:text-6xl uppercase mb-8">STAY AHEAD OF THE CURVE</h2>
+<p class="font-body text-body mb-10 max-w-lg">Get the latest extensions and performance updates delivered directly to your inbox. No fluff, just gear.</p>
+<div class="flex flex-col md:flex-row gap-4 w-full max-w-md">
+<input class="flex-grow h-14 px-6 border border-outline rounded-full text-label-sm focus:ring-primary focus:border-primary" placeholder="YOUR EMAIL ADDRESS" type="email"/>
+<button class="bg-primary text-on-primary px-10 h-14 rounded-full font-button-text uppercase font-bold whitespace-nowrap">JOIN THE SQUAD</button>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full py-section-gap-sm px-margin-desktop flex flex-col bg-surface border-t border-outline-variant dark:border-outline max-w-full mx-auto">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-12 mb-16">
+<div class="col-span-1 md:col-span-1">
+<span class="font-h2 text-h2 font-bold uppercase mb-6 block">STITCH</span>
+<p class="font-label-sm text-label-sm text-secondary leading-relaxed">Pioneering the next generation of digital infrastructure through aggressive innovation and elite performance tools.</p>
+</div>
+<div>
+<h4 class="font-label-sm font-black uppercase mb-6">RESOURCES</h4>
+<ul class="space-y-4">
+<li><a class="font-label-sm text-secondary hover:text-primary transition-opacity opacity-80 hover:opacity-100 uppercase" href="#">DOCUMENTATION</a></li>
+<li><a class="font-label-sm text-secondary hover:text-primary transition-opacity opacity-80 hover:opacity-100 uppercase" href="#">DEVELOPER PORTAL</a></li>
+<li><a class="font-label-sm text-secondary hover:text-primary transition-opacity opacity-80 hover:opacity-100 uppercase" href="#">COMMUNITY FORUM</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-label-sm font-black uppercase mb-6">COMPANY</h4>
+<ul class="space-y-4">
+<li><a class="font-label-sm text-secondary hover:text-primary transition-opacity opacity-80 hover:opacity-100 uppercase" href="#">ABOUT STITCH</a></li>
+<li><a class="font-label-sm text-secondary hover:text-primary transition-opacity opacity-80 hover:opacity-100 uppercase" href="#">CAREERS</a></li>
+<li><a class="font-label-sm text-secondary hover:text-primary transition-opacity opacity-80 hover:opacity-100 uppercase" href="#">CONTACT</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-label-sm font-black uppercase mb-6">SUPPORT</h4>
+<ul class="space-y-4">
+<li><a class="font-label-sm text-secondary hover:text-primary transition-opacity opacity-80 hover:opacity-100 uppercase" href="#">PRIVACY POLICY</a></li>
+<li><a class="font-label-sm text-secondary hover:text-primary transition-opacity opacity-80 hover:opacity-100 uppercase" href="#">TERMS OF SERVICE</a></li>
+<li><a class="font-label-sm text-secondary hover:text-primary transition-opacity opacity-80 hover:opacity-100 uppercase" href="#">HELP CENTER</a></li>
+</ul>
+</div>
+</div>
+<div class="flex flex-col md:flex-row justify-between items-center pt-12 border-t border-outline-variant">
+<span class="font-label-sm text-label-sm uppercase text-secondary mb-4 md:mb-0">© 2024 STITCH MARKETPLACE. ALL RIGHTS RESERVED.</span>
+<div class="flex gap-8">
+<span class="material-symbols-outlined text-secondary hover:text-primary cursor-pointer" data-icon="language">language</span>
+<span class="material-symbols-outlined text-secondary hover:text-primary cursor-pointer" data-icon="share">share</span>
+</div>
+</div>
+</footer>
+</body></html>
